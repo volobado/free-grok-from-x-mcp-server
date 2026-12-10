@@ -5,7 +5,7 @@ description = "Free Grok from X in your terminal and as an MCP server: uses your
 readme = "README.md"
 license = "MIT"
 authors = [
-    { name = "Volo Bado", email = "274094911+volobado@users.noreply.github.com" }
+    { name = "Voldemar Bado", email = "274094911+volobado@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 keywords = ["grok", "x", "twitter", "mcp", "mcp-server", "claude", "cli", "chrome-extension"]
